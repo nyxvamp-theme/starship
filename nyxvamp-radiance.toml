@@ -1,0 +1,40 @@
+# nyxvamp radiance palette for starship
+# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# Light theme optimized for daylight use
+
+[palettes.nyxvamp_radiance]
+# Base colors
+base = "#F7F7FF"              # Off-white background
+mantle = "#E8E8F0"            # Light gray
+crust = "#EAEAF0"             # Slightly lighter gray
+
+# Surface colors  
+surface0 = "#E8E8F0"          # Light gray
+surface1 = "#E8D5FF"          # Light purple selection
+surface2 = "#D5D0E8"          # Slightly darker surface
+
+# Overlay colors
+overlay0 = "#5A5570"          # Darker gray
+overlay1 = "#4A4560"          # Darker purple-gray
+overlay2 = "#6E6A86"          # Medium gray
+
+# Text colors
+text = "#1E1E2E"              # Deep navy foreground
+subtext1 = "#2A2A40"          # Slightly lighter navy
+subtext0 = "#3A3A50"          # Medium navy
+
+# Accent colors
+rosewater = "#9F1239"         # Even darker pink
+flamingo = "#C2410C"          # Darker orange
+pink = "#9F1239"              # Even darker pink
+mauve = "#9655FF"             # Deep purple
+red = "#E78284"               # Soft red
+maroon = "#D78284"            # Muted red
+peach = "#C2410C"             # Darker orange
+yellow = "#E5C890"            # Soft yellow
+green = "#A6DA95"             # Soft green
+teal = "#8BD5CA"              # Soft cyan
+sky = "#96CDFB"               # Blue
+sapphire = "#8CAAEE"          # Soft blue
+blue = "#005F87"              # Dark blue
+lavender = "#6B46C1"          # Darker purple

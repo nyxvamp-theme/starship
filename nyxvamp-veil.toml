@@ -1,0 +1,40 @@
+# nyxvamp veil palette for starship
+# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# Dark theme for versatile use
+
+[palettes.nyxvamp_veil]
+# Base colors
+base = "#1E1E2E"              # Dark purple background
+mantle = "#302D41"            # Status bg
+crust = "#2A2A3C"             # Virtual ruler bg
+
+# Surface colors
+surface0 = "#2E2E3E"          # Cursorline
+surface1 = "#494D64"          # Grayish selection
+surface2 = "#5A5A70"          # Darker surface
+
+# Overlay colors
+overlay0 = "#6E6A86"          # Medium gray
+overlay1 = "#7A7A90"          # Lighter gray
+overlay2 = "#8A8AA0"          # Even lighter gray
+
+# Text colors
+text = "#D9E0EE"              # Light lavender foreground
+subtext1 = "#C9D0DD"          # Slightly darker lavender
+subtext0 = "#B9C0CD"          # Medium lavender
+
+# Accent colors
+rosewater = "#F28FAD"         # Pink
+flamingo = "#F8BD96"          # Peach
+pink = "#F5C2E7"              # Soft pink
+mauve = "#DDB6F2"             # Purple
+red = "#E78284"               # Red
+maroon = "#D78284"            # Muted red
+peach = "#F8BD96"             # Peach
+yellow = "#E5C890"            # Yellow
+green = "#ABE9B3"             # Green
+teal = "#8BD5CA"              # Cyan
+sky = "#96CDFB"               # Blue
+sapphire = "#8CAAEE"          # Soft blue
+blue = "#96CDFB"              # Blue
+lavender = "#C9CBFF"          # Lavender

@@ -1,0 +1,40 @@
+# nyxvamp obsidian palette for starship
+# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# Very dark theme for focused nighttime coding
+
+[palettes.nyxvamp_obsidian]
+# Base colors
+base = "#000A0F"              # Very dark background
+mantle = "#0E0E10"            # Status inactive bg
+crust = "#191921"             # Virtual ruler bg
+
+# Surface colors
+surface0 = "#1E1E20"          # Cursorline
+surface1 = "#2E2E30"          # Dark gray selection
+surface2 = "#3E3E40"          # Darker surface
+
+# Overlay colors
+overlay0 = "#5E5A76"          # Dark gray
+overlay1 = "#6E6A86"          # Medium gray
+overlay2 = "#7E7A96"          # Lighter gray
+
+# Text colors
+text = "#C0C0CE"              # Slightly muted foreground
+subtext1 = "#B0B0BE"          # Slightly darker muted
+subtext0 = "#A0A0AE"          # Medium muted
+
+# Accent colors
+rosewater = "#F28FAD"         # Pink
+flamingo = "#D8A080"          # Muted peach
+pink = "#F5C2E7"              # Pink
+mauve = "#A090C0"             # Muted purple
+red = "#D78284"               # Muted red
+maroon = "#C78284"            # Darker muted red
+peach = "#D8A080"             # Muted peach
+yellow = "#D5B880"            # Muted yellow
+green = "#8FBF8F"             # Muted green
+teal = "#7BB5A8"              # Muted cyan
+sky = "#7FAFD7"               # Muted blue
+sapphire = "#7A9CCC"          # Muted blue
+blue = "#7FAFD7"              # Muted blue
+lavender = "#A0A0D0"          # Muted lavender
