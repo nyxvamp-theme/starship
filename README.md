@@ -10,12 +10,15 @@ a minimalist theme collection, inspired by a blend of gothic and emo aesthetics 
 
 3. **radiance**: light theme optimized for daylight use, ensuring excellent readability.
 
+4. **jhujuba**: pink-tinted mid-dark theme, sweeter than veil.
+
 ## usage
 
 1. download one of the theme files:
    - `nyxvamp-veil.toml`
    - `nyxvamp-obsidian.toml`
    - `nyxvamp-radiance.toml`
+   - `nyxvamp-jhujuba.toml`
 
 2. add the palette to your starship configuration (`~/.config/starship.toml`):
    ```toml
@@ -28,6 +31,9 @@ a minimalist theme collection, inspired by a blend of gothic and emo aesthetics 
    
    # For radiance variant:
    palette = "nyxvamp_radiance"
+   
+   # For jhujuba variant:
+   palette = "nyxvamp_jhujuba"
    ```
 
 3. include the palette file in your starship config:
@@ -39,7 +45,7 @@ a minimalist theme collection, inspired by a blend of gothic and emo aesthetics 
    # Then copy the contents of the chosen nyxvamp-*.toml file
    # into your starship.toml, or include it via:
    format = "$all"
-   palette = "nyxvamp_veil"  # or nyxvamp_obsidian, nyxvamp_radiance
+   palette = "nyxvamp_veil"  # or nyxvamp_obsidian, nyxvamp_radiance, nyxvamp_jhujuba
    
    # [palettes.nyxvamp_veil] section goes here...
    ```

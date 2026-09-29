@@ -1,0 +1,40 @@
+# nyxvamp jhujuba palette for starship
+# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# Pink-tinted mid-dark theme, sweeter than veil
+
+[palettes.nyxvamp_jhujuba]
+# Base colors
+base = "#392735"              # Dark mauve background
+mantle = "#493644"            # Status bg
+crust = "#493644"             # Virtual ruler bg
+
+# Surface colors
+surface0 = "#493644"          # Cursorline
+surface1 = "#64485E"          # Mauve selection
+surface2 = "#8A6E86"          # Darker surface
+
+# Overlay colors
+overlay0 = "#8A6E86"          # Medium gray
+overlay1 = "#AB8EA7"          # Lighter gray
+overlay2 = "#AB8EA7"          # Even lighter gray
+
+# Text colors
+text = "#EDD7E4"              # Light pink foreground
+subtext1 = "#AB8EA7"          # Slightly darker pink-gray
+subtext0 = "#8A6E86"          # Medium pink-gray
+
+# Accent colors
+rosewater = "#FDA293"         # Coral
+flamingo = "#F7BD8F"          # Peach
+pink = "#EEA2D4"              # Soft pink
+mauve = "#C9C3F9"             # Lavender
+red = "#F2798F"               # Hot pink
+maroon = "#E17D7E"            # Muted red
+peach = "#F7BD8F"             # Peach
+yellow = "#E3C78E"            # Yellow
+green = "#A1E0AD"             # Green
+teal = "#83CEC8"              # Cyan
+sky = "#91C3F6"               # Blue
+sapphire = "#91C3F6"          # Soft blue
+blue = "#91C3F6"              # Blue
+lavender = "#C9C3F9"          # Lavender
