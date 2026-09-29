@@ -14,7 +14,7 @@ surface1 = "#494D64"          # Grayish selection
 surface2 = "#5A5A70"          # Darker surface
 
 # Overlay colors
-overlay0 = "#6E6A86"          # Medium gray
+overlay0 = "#8C88A6"          # Medium gray
 overlay1 = "#7A7A90"          # Lighter gray
 overlay2 = "#8A8AA0"          # Even lighter gray
 
@@ -24,7 +24,7 @@ subtext1 = "#C9D0DD"          # Slightly darker lavender
 subtext0 = "#B9C0CD"          # Medium lavender
 
 # Accent colors
-rosewater = "#F28FAD"         # Pink
+rosewater = "#E1C487"         # Gold
 flamingo = "#F8BD96"          # Peach
 pink = "#F5C2E7"              # Soft pink
 mauve = "#DDB6F2"             # Purple

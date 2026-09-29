@@ -14,7 +14,7 @@ surface1 = "#2E2E30"          # Dark gray selection
 surface2 = "#3E3E40"          # Darker surface
 
 # Overlay colors
-overlay0 = "#5E5A76"          # Dark gray
+overlay0 = "#8682A0"          # Dark gray
 overlay1 = "#6E6A86"          # Medium gray
 overlay2 = "#7E7A96"          # Lighter gray
 
@@ -24,7 +24,7 @@ subtext1 = "#B0B0BE"          # Slightly darker muted
 subtext0 = "#A0A0AE"          # Medium muted
 
 # Accent colors
-rosewater = "#F28FAD"         # Pink
+rosewater = "#D7BA7D"         # Gold
 flamingo = "#D8A080"          # Muted peach
 pink = "#F5C2E7"              # Pink
 mauve = "#A090C0"             # Muted purple
